@@ -1,0 +1,11 @@
+refs/
+.env
+.env.*
+node_modules/
+dist/
+.vercel/
+.omc/
+.remember/
+.serena/
+.DS_Store
+*.log
